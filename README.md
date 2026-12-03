@@ -9,3 +9,6 @@
 - [Fall 2025](https://mech230.github.io/F25/)
 - [Spring 2026](https://mech230.github.io/S26/)
 - [Fall 2026](https://mech230.github.io/F26/)
+- [Spring 2027](https://mech230.github.io/S27/)
+
+**[Lecture notes](https://mech230.github.io/notes/)** · **[My grades](https://mech230.github.io/notes/grades.html)**
